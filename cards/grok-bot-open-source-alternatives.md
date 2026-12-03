@@ -18,7 +18,12 @@
 - 每个 Bot 可有浏览器、Terminal、文件和桌面；Routine 可由计划、邮件或 webhook 触发。
 - 本地 Docker 模式把 Bot 电脑运行成独立 sibling containers 和 per-bot networks；也支持 E2B、Daytona 等远程电脑提供商。
 - 截至核验时约 10.9k stars，v0.18.0，项目创建于 2026-08，变化很快，仍应视为 beta。
-- 安全边界：restricted egress 只阻止私网和云 metadata，不阻止公网；浏览器或 shell 仍可向公网外发数据。使用时必须保持最小权限、独立凭据和人工审批。
+- 核心运行时是 TypeScript monorepo：Web/Desktop/Mobile 客户端连接 Hono API；Postgres 持久化用户、Bot、消息、Memory、Routine、审批和审计；Graphile Worker 负责唤醒与后台任务；默认 Agent runtime 为 Pi；每个 Bot computer 由独立 Docker 容器或远程 sandbox provider 承载。
+- 本地 Docker 的 Bot computer 使用 per-bot network 和持久 Home；Home 保存文件、浏览器 Profile/Cookie 与 CLI token。API 不直接持有无限制 Docker socket，生命周期交给内部 supervisor。
+- 内容加密覆盖消息、事件、压缩摘要和 Memory；凭据始终加密。新凭据使用带 per-record salt 和 row-bound AAD 的 versioned AES-GCM；对象存储中的 Home 与 artifact 上传前在服务器端加密。
+- 审批支持 Never ask、Auto 和 Ask，但 Block rule 与安全检查始终生效，购买始终要求真人审批；无人值守任务无法取得审批时拒绝购买。
+- 安全边界：restricted egress 只阻止宿主机、私网和云 metadata，不阻止公网；浏览器或 shell 仍可向任意公网地址外发数据。自动审批模型也不是安全边界。使用时必须保持最小权限、独立凭据和人工审批。
+- 自托管基线约 2 vCPU/4 GB RAM；Rakazo 本体约 1 GB，每个运行中的 Bot computer 默认上限 2 GB RAM、2 CPU。并发 Bot 多时应增加内存或改用远程 computer provider。
 
 固定证据：
 - 定位与功能：https://github.com/elie222/rakazo/blob/70459759bdf4d4584d3084d72b68929131bb2760/README.md#L12-L37
@@ -26,6 +31,10 @@
 - 自托管与 Sandbox provider：https://github.com/elie222/rakazo/blob/70459759bdf4d4584d3084d72b68929131bb2760/README.md#L102-L147
 - 凭据与 MCP 配置：https://github.com/elie222/rakazo/blob/70459759bdf4d4584d3084d72b68929131bb2760/README.md#L149-L178
 - 固定提交：https://github.com/elie222/rakazo/commit/70459759bdf4d4584d3084d72b68929131bb2760
+- Docker computer 网络边界：https://github.com/elie222/rakazo/blob/70459759bdf4d4584d3084d72b68929131bb2760/docs/self-host-docker-computers.md#L41-L52
+- 存储与加密：https://github.com/elie222/rakazo/blob/70459759bdf4d4584d3084d72b68929131bb2760/docs/self-host-storage.md#L30-L43
+- Bot Home 与凭据：https://github.com/elie222/rakazo/blob/70459759bdf4d4584d3084d72b68929131bb2760/docs/self-host-storage.md#L83-L89
+- 审批模式：https://github.com/elie222/rakazo/blob/70459759bdf4d4584d3084d72b68929131bb2760/docs/self-host-models.md#L56-L68
 
 ## Munder Difflin
 
