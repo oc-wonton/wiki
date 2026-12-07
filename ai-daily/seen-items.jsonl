@@ -1969,3 +1969,7 @@
 {"key":"url:https://mistral.ai/products/vibe","title":"Mistral 把 Le Chat 与 Coding Agent 统一为 Vibe","url":"https://mistral.ai/products/vibe/","source":"Mistral / Hacker News","firstSentAt":"2026-12-06T01:00:00Z"}
 {"key":"github:jundot/omlx","title":"oMLX：Apple Silicon 本地推理服务器与两级 KV cache","url":"https://github.com/jundot/omlx","source":"GitHub Trending / GitHub Releases","firstSentAt":"2026-12-06T01:00:00Z"}
 {"key":"github:infisical/infisical","title":"Infisical：Agent secret、PKI、PAM 与审计治理平台","url":"https://github.com/Infisical/infisical","source":"GitHub Trending / GitHub Releases","firstSentAt":"2026-12-06T01:00:00Z"}
+{"key":"url:https://andonlabs.com/evals/mmm-bench","title":"MMM-Bench：15 个 Agent 在真实市场创业 77 小时均未盈利","url":"https://andonlabs.com/evals/mmm-bench","source":"Andon Labs / Hacker News","firstSentAt":"2026-12-07T01:00:00Z"}
+{"key":"github:rindig/icm-architect","title":"ICM Architect：用文件夹结构替代顺序型 Agent orchestration","url":"https://github.com/RinDig/icm-architect","source":"GitHub Trending","firstSentAt":"2026-12-07T01:00:00Z"}
+{"key":"github:jesdga95/basalt","title":"Basalt：面向 NVIDIA Blackwell 的本地 LLM 推理引擎","url":"https://github.com/jesdga95/basalt","source":"GitHub Trending / GitHub Releases","firstSentAt":"2026-12-07T01:00:00Z"}
+{"key":"url:https://github.com/niko1221/strata/releases/tag/v0.2.28","title":"Strata v0.2.28 与 stars 相对上次推送增长约 4.9 倍","url":"https://github.com/Niko1221/Strata/releases/tag/v0.2.28","source":"GitHub Trending / GitHub Releases","firstSentAt":"2026-12-07T01:00:00Z"}
