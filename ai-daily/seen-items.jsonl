@@ -2046,3 +2046,9 @@
 {"key":"github:the-shop/mitnc","title":"MITNC-1.0：对所有人宽松但排除 Anthropic 的 source-available 许可证","url":"https://github.com/the-shop/mitnc","source":"Hacker News / GitHub","firstSentAt":"2026-12-20T01:00:00Z"}
 {"key":"github:sickn33/agentic-awesome-skills","title":"Agentic Awesome Skills：跨 Agent 宿主的可发现 skill 目录与 plan preview","url":"https://github.com/sickn33/agentic-awesome-skills","source":"GitHub Trending / GitHub Releases","firstSentAt":"2026-12-20T01:00:00Z"}
 {"key":"github:fastrepl/anarlog","title":"Anarlog：本地优先的会议 AI notepad、CLI 与 MCP","url":"https://github.com/fastrepl/anarlog","source":"GitHub Trending / GitHub Releases","firstSentAt":"2026-12-20T01:00:00Z"}
+{"key":"url:https://paul.koeck.dev/writeups/gemini-chat-titles","title":"Gemini 曾向未登录用户实时泄露跨账号聊天标题与稳定伪名 ID","url":"https://paul.koeck.dev/writeups/gemini-chat-titles","source":"Security Research / Hacker News","firstSentAt":"2026-12-21T01:00:00Z"}
+{"key":"url:https://news.ycombinator.com/item?id=50968353","title":"Anthropic safeguard 的真实误伤开始集中浮出水面","url":"https://news.ycombinator.com/item?id=50968353","source":"Hacker News","firstSentAt":"2026-12-21T01:00:00Z"}
+{"key":"github:google/gnm","title":"Google GNM：开放参数化人类模型与感知栈","url":"https://github.com/google/GNM","source":"GitHub Trending / Google","firstSentAt":"2026-12-21T01:00:00Z"}
+{"key":"github:1jehuang/jcode","title":"jcode：高密度并行 Coding Agent harness","url":"https://github.com/1jehuang/jcode","source":"GitHub Trending / GitHub Releases","firstSentAt":"2026-12-21T01:00:00Z"}
+{"key":"github:google-research/harness2","title":"Harness²：递归优化 Agent harness 的研究框架","url":"https://github.com/google-research/harness2","source":"GitHub Trending / Google Research","firstSentAt":"2026-12-21T01:00:00Z"}
+{"key":"github:openhackai/openhack","title":"OpenHack：本地 AI 代码扫描与授权 Web pentest harness","url":"https://github.com/openhackai/OpenHack","source":"GitHub Trending / GitHub Releases","firstSentAt":"2026-12-21T01:00:00Z"}
